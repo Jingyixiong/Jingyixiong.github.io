@@ -7,7 +7,8 @@
    build step is needed for this file.
 
    Rules:
-   - `news[].text` may contain <b> and <a> tags.
+   - `news[].text` may contain <b> and <a> tags, and an award crown:
+     <span class="crown" aria-hidden="true"></span>.
    - Newest news first. The homepage shows the first 5 and
      reveals the rest behind "+ show earlier".
    ============================================================ */
@@ -15,6 +16,11 @@
 window.SITE = {
 
   news: [
+    { date: 'Dec 2026',
+      text: '<span class="crown" aria-hidden="true"></span>' +
+            '<b><a href="https://qiwang067.github.io/bendtwin">BendTwin</a></b> received the <b>Outstanding Paper Award</b> at the ' +
+            '<b><a href="https://sites.google.com/view/neurips-2026-workshop-pudm">NeurIPS 2026 Workshop on Physical Understanding for Decision-Making (PUDM)</a></b>!' },
+
     { date: 'Sep 2026',
       text: '<b><a href="https://qiwang067.github.io/bendtwin">BendTwin</a></b> has been accepted to the ' +
             '<b><a href="https://sites.google.com/view/neurips-2026-workshop-pudm">NeurIPS 2026 Workshop on Physical Understanding for Decision-Making (PUDM)</a></b> ' +

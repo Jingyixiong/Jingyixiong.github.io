@@ -73,6 +73,10 @@
     }
     if (p.workshop) {
       out += '<span class="badge workshop-badge">' + esc(p.workshop.badge) + '</span>';
+      if (p.workshop.award) {
+        out += '<span class="badge award-badge">' +
+          '<span class="crown" aria-hidden="true"></span>' + esc(p.workshop.award) + '</span>';
+      }
     }
     if (p.venue.status === 'dataset' || p.is_dataset) {
       out += '<span class="badge">Dataset</span>';
@@ -83,7 +87,9 @@
   function workshopNote(p) {
     if (!p.workshop) return '';
     var w = p.workshop;
-    return '<div class="workshop-note">' + esc(w.presentation) + ' at ' +
+    return '<div class="workshop-note">' +
+      (w.award ? '<b class="award-text">' + esc(w.award) + '</b> · ' : '') +
+      esc(w.presentation) + ' at ' +
       '<a href="' + esc(w.url) + '" target="_blank" rel="noopener">' + esc(w.name) + '</a>' +
       (w.non_archival ? ' — non-archival workshop.' : '.') + '</div>';
   }

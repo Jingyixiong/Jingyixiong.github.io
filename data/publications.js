@@ -86,6 +86,7 @@ window.PUBLICATIONS = [
       "name": "Physical Understanding for Decision-Making (PUDM)",
       "url": "https://sites.google.com/view/neurips-2026-workshop-pudm",
       "presentation": "Accepted for oral presentation",
+      "award": "Outstanding Paper Award",
       "non_archival": true
     },
     "themes": [

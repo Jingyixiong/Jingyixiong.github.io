@@ -22,6 +22,10 @@
   --t-physics:#6b4fa8;
   --t-embodied:#b5651d;
 
+  /* award highlight (crown badge, award news) */
+  --gold:#8a5a00;
+  --gold-bg:#fbf1d9;
+
   /* metrics */
   --max:1000px;
   --r:6px;
@@ -35,6 +39,7 @@
     --band:#14171b; --accent:#7fb3e0; --accent-fg:#8ec0ea; --chip:#1b222a;
     --warn:#e08a6d; --fig-mat:#14171b;
     --t-perception:#5aa8c4; --t-physics:#a48ede; --t-embodied:#e0a05a;
+    --gold:#e8c065; --gold-bg:#2a2414;
   }
 }
 
@@ -44,12 +49,14 @@ html[data-theme="dark"]{
   --band:#14171b; --accent:#7fb3e0; --accent-fg:#8ec0ea; --chip:#1b222a;
   --warn:#e08a6d; --fig-mat:#14171b;
   --t-perception:#5aa8c4; --t-physics:#a48ede; --t-embodied:#e0a05a;
+  --gold:#e8c065; --gold-bg:#2a2414;
 }
 html[data-theme="light"]{
   --bg:#ffffff; --fg:#14171a; --muted:#6b7280; --line:#e6e8eb;
   --band:#f6f7f9; --accent:#1f4e79; --accent-fg:#1f4e79; --chip:#eef3f8;
   --warn:#b04a2f; --fig-mat:#ffffff;
   --t-perception:#1f6f8b; --t-physics:#6b4fa8; --t-embodied:#b5651d;
+  --gold:#8a5a00; --gold-bg:#fbf1d9;
 }
 
 *{box-sizing:border-box}

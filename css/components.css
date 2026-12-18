@@ -122,6 +122,20 @@ html[data-theme="dark"] .filters button[aria-pressed="true"]{color:#0e1013}
 }
 .badge.outline{background:transparent; border:1px solid var(--line); color:var(--muted)}
 .badge.workshop-badge{max-width:calc(100% - 7px); white-space:normal}
+.badge.award-badge{background:var(--gold-bg); color:var(--gold)}
+.badge.award-badge .crown{margin-right:4px}
+
+/* Small crown icon for awards. Drawn as a mask so it takes the current text
+   colour; usable anywhere, e.g. <span class="crown" aria-hidden="true"></span>
+   inside a news item in data/content.js. */
+.crown{
+  display:inline-block; width:1.15em; height:1.15em; vertical-align:-.2em;
+  background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2.5 7.5 7.5 11.5 12 4.5l4.5 7 5-4L19.5 17h-15zM4.5 18.5h15v2h-15z'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2.5 7.5 7.5 11.5 12 4.5l4.5 7 5-4L19.5 17h-15zM4.5 18.5h15v2h-15z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.news .crown{color:var(--gold); margin-right:3px}
+.pub .workshop-note .award-text{color:var(--gold); font-weight:650}
 .badge.new{background:var(--accent); color:#fff}
 html[data-theme="dark"] .badge.new{color:#0e1013}
 @media (prefers-color-scheme:dark){

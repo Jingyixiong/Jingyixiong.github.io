@@ -119,6 +119,11 @@ for d in sorted(PAPERS.iterdir(), reverse=True):
                 fail(f"{d.name}: workshop.url must be an HTTP(S) URL")
             if not isinstance(workshop.get("non_archival"), bool):
                 fail(f"{d.name}: workshop.non_archival must be true or false")
+            # optional award, shown as a crown badge next to the title
+            if "award" in workshop:
+                award = workshop["award"]
+                if not isinstance(award, str) or not award.strip():
+                    fail(f"{d.name}: workshop.award must be a non-empty string when present")
 
     # -- media
     media = p.setdefault("media", {})
